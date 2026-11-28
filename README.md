@@ -87,4 +87,4 @@ fictional_composite: true
 
 लेख इथे लिहा.
 
-— आ. ई. चा. घो.
+— ई. चा. घो.
