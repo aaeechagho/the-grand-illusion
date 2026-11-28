@@ -18,19 +18,19 @@ Marathi and English pieces may explore the same subject, but they are written as
 
 **Publication:** The Grand Illusion | भविष्य प्रलंबित  
 **Tagline:** घोषणेला गती. अंमलबजावणीला वेळ.  
-**Marathi byline:** **आ.** ई. चा. घो
+**Marathi byline:** अपूर्णानंद
 
 **Author's guiding line:**
 
 > पद तुमचं असेल; पण प्रश्न विचारण्याचा अधिकार माझाही आहे!
 
-The byline आ. ई. चा. घो is a pseudonymous literary signature. The narrator is an ordinary citizen with an unusually active question-asking habit and the confidence to ask questions usually reserved for those in positions of authority.
+The byline अपूर्णानंद is a pseudonymous literary signature. The narrator is an ordinary citizen with an unusually active question-asking habit and the confidence to ask questions usually reserved for those in positions of authority.
 
 The narrator is not presented as an actual elected representative or public official.
 
 Every Marathi article will carry the signature:
 
-— **आ.** ई. चा. घो
+— अपूर्णानंद
 
 ## What this publication explores
 
@@ -87,4 +87,4 @@ fictional_composite: true
 
 लेख इथे लिहा.
 
-— ई. चा. घो
+— अपूर्णानंद
