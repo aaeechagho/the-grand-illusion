@@ -1,0 +1,13 @@
+---
+layout: default
+title: "English essays"
+lang: en
+permalink: /en/
+---
+<section class="page-intro"><p class="eyebrow">ENGLISH EDITION</p><h1>English essays</h1><p>English pieces are written as independent essays, not mechanical translations of the Marathi editions. The subject may overlap; the voice, structure and comic timing can differ.</p></section>
+<div class="post-list">
+{% assign posts = site.posts | where: "lang", "en" %}
+{% for post in posts %}
+<article class="list-item"><p class="card-meta">{{ post.date | date: "%d %B %Y" }} · SATIRE</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt }}</p><a class="read-link" href="{{ post.url | relative_url }}">Read the essay →</a></article>
+{% else %}<p>The English reading room is being prepared. New essays will appear here.</p>{% endfor %}
+</div>

@@ -1,0 +1,42 @@
+---
+layout: default
+permalink: /
+title: "भविष्य प्रलंबित"
+lang: mr
+---
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">A MULTIDOMAIN SATIRE PUBLICATION</p>
+    <h1>भविष्य प्रलंबित.<br><em>The Future Is Under Process.</em></h1>
+    <p class="hero-lede">घोषणा आज. बैठक उद्या. अंमलबजावणी पुढील सूचनेपर्यंत.</p>
+    <p class="hero-description">संस्था, प्रशासन, शिक्षण, राजकारण, सार्वजनिक भाषा, निधी, आकडे, समित्या आणि रोजच्या जीवनातील मोठ्या दाव्यांकडे एका सामान्य नागरिकाच्या मिश्कील नजरेतून पाहणारे बहुविषयक व्यंगलेखन.</p>
+    <div class="hero-actions"><a class="button button-dark" href="{{ '/mr/' | relative_url }}">मराठी वाचा</a><a class="button button-outline" href="{{ '/en/' | relative_url }}">Read in English</a></div>
+  </div>
+  <div class="hero-art">
+    <img src="{{ '/assets/cartoons/future-ribbon.svg' | relative_url }}" alt="A fictional official cuts a ribbon in front of a sign that says Future: Under Process">
+    <p class="art-caption">प्रकल्प अजून सुरू नाही. पण उद्घाटन वेळेवर झाले.</p>
+  </div>
+</section>
+
+<section class="manifesto-strip">
+  <span>VISION</span><span>GOVERNANCE</span><span>IMPACT</span><span>COMMITTEE</span><span>FOLLOW-UP</span><span>प्रलंबित</span>
+</section>
+
+<section class="section-block">
+  <div class="section-heading"><div><p class="eyebrow">RECENT DISPATCHES</p><h2>नवीन नोंदी</h2></div><a class="text-link" href="{{ '/archive/' | relative_url }}">सर्व लेख पाहा →</a></div>
+  <div class="post-grid">
+    {% for post in site.posts limit:4 %}
+      <article class="post-card">
+        <p class="card-meta">{{ post.lang_label | default: post.lang }} · {{ post.date | date: "%d %b %Y" }}</p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.excerpt | default: post.content | strip_html | truncate: 150 }}</p>
+        <a class="read-link" href="{{ post.url | relative_url }}">वाचा / Read →</a>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="two-column-callout">
+  <div><p class="eyebrow">THE NARRATOR</p><h2>एक सामान्य नागरिक.<br>थोडा जास्त प्रश्नकर्ता.</h2><p>मी कोणाचं प्रतिनिधित्व करत नाही. मी फक्त नागरिक आहे. फरक एवढाच की कार्यक्रमात टाळ्या वाजवण्याआधी प्रश्न विचारण्याची माझी सवय आहे.</p><p class="signature">— आ. ई. चा. घो.</p></div>
+  <div class="callout-panel"><p class="eyebrow">THE HOUSE RULE</p><p class="big-quote">“पद तुमचं असेल; पण प्रश्न विचारण्याचा अधिकार माझाही आहे!”</p><a class="text-link" href="{{ '/method/' | relative_url }}">विनोदाची मर्यादा आणि संपादकीय पद्धत →</a></div>
+</section>

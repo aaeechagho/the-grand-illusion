@@ -1,0 +1,15 @@
+---
+layout: default
+title: "Archive"
+lang: mr
+permalink: /archive/
+---
+<section class="page-intro"><p class="eyebrow">THE PUBLIC RECORD</p><h1>लेखसंग्रह / Archive</h1><p>प्रत्येक लेखाची तारीख, भाषा आणि स्वतंत्र पान. काल्पनिक व्यंग आणि दस्तऐवजाधारित लेख यांमधील फरक स्पष्ट ठेवला जातो.</p></section>
+<label class="search-label" for="archive-search">लेख शोधा / Search the archive</label>
+<input id="archive-search" class="archive-search" type="search" placeholder="शीर्षक किंवा विषय..." autocomplete="off">
+<div class="post-list" id="archive-list">
+{% for post in site.posts %}
+<article class="list-item searchable" data-search="{{ post.title | escape }} {{ post.excerpt | strip_html | escape }} {{ post.lang }}"><p class="card-meta">{{ post.lang_label | default: post.lang }} · {{ post.date | date: "%d %B %Y" }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt }}</p></article>
+{% endfor %}
+</div>
+<p id="no-results" class="small-note" hidden>या शोधासाठी लेख सापडला नाही.</p>

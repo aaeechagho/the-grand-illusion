@@ -1,0 +1,13 @@
+---
+layout: default
+title: "मराठी लेख"
+lang: mr
+permalink: /mr/
+---
+<section class="page-intro"><p class="eyebrow">MARATHI EDITION</p><h1>मराठी लेखन</h1><p>मराठी लेख स्वतंत्र लहेजात लिहिले जातील. इंग्रजी संज्ञा जिथे आवश्यक आहेत तिथेच—विनोदाचा ठेका आणि भाषेचा स्वभाव मराठीच.</p></section>
+<div class="post-list">
+{% assign posts = site.posts | where: "lang", "mr" %}
+{% for post in posts %}
+<article class="list-item"><p class="card-meta">{{ post.date | date: "%d %B %Y" }} · व्यंगलेखन</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt }}</p><a class="read-link" href="{{ post.url | relative_url }}">पूर्ण लेख वाचा →</a></article>
+{% else %}<p>नवीन लेख लवकरच.</p>{% endfor %}
+</div>

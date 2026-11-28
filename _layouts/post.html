@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="article-shell">
+  <header class="article-header">
+    <p class="eyebrow">{{ page.lang_label | default: page.lang | upcase }} · {{ page.series | default: "व्यंग्यलेखन / SATIRE" }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.subtitle %}<p class="article-subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+    <div class="article-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time>
+      <span>लेखक-स्वाक्षरी / Byline: आ. ई. चा. घो.</span>
+    </div>
+  </header>
+
+  {% if page.fictional_composite %}
+  <aside class="fiction-note" aria-label="Fiction notice">
+    <strong>काल्पनिक संमिश्र व्यंग / Fictional composite satire.</strong>
+    या लेखातील पात्रे, संवाद आणि प्रसंग काल्पनिक आहेत. हा एखाद्या विशिष्ट व्यक्ती, संस्था किंवा प्रत्यक्ष घटनेचा वृत्तान्त नाही; तसेच तो कोणत्याही व्यक्तीवर गैरकृत्याचा आरोप करत नाही.
+  </aside>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <footer class="article-end">
+    <p class="signature">— आ. ई. चा. घो.</p>
+    <p class="small-note">लेखातील तथ्यात्मक दावे असल्यास त्यांचे स्रोत स्वतंत्रपणे द्यावेत. व्यंग हे पुराव्याचा पर्याय नाही.</p>
+    <div class="article-links"><a href="{{ '/method/' | relative_url }}">संपादकीय पद्धत</a><a href="{{ '/corrections/' | relative_url }}">दुरुस्ती नोंद</a><a href="{{ '/archive/' | relative_url }}">संग्रह</a></div>
+  </footer>
+</article>

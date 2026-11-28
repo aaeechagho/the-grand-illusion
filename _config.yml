@@ -1,0 +1,27 @@
+title: "भविष्य प्रलंबित | The Future Is Under Process"
+short_title: "भविष्य प्रलंबित"
+tagline: "घोषणेला गती. अंमलबजावणीला वेळ."
+description: "A bilingual, multidisciplinary satire publication about institutional language, public life, administration, academia, metrics and the distance between announcement and outcome."
+url: "https://example.github.io"
+baseurl: ""
+lang: "mr"
+default_lang: "mr"
+markdown: kramdown
+permalink: pretty
+future: false
+show_excerpts: true
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - CONTENT-LICENSE.md
+  - EDITORIAL-POLICY.md
+  - CONTRIBUTING.md
+  - .gitignore
+  - vendor
+  - .github
+collections: {}
