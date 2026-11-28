@@ -163,7 +163,7 @@ Write the article in natural Marathi.
 
 End every Marathi article with:
 
-`— **आ.** ई. चा. घो`
+`— आ. ई. चा. घो`
 
 ### English post template
 
@@ -252,7 +252,7 @@ Third-party material is not relicensed by this repository. Its original copyrigh
 
 - Replace the example website URL in `_config.yml` with the actual site origin.
 - Check all draft articles, source links, images, descriptions and bylines.
-- Confirm that every Marathi article ends with `— **आ.** ई. चा. घो`
+- Confirm that every Marathi article ends with `— आ. ई. चा. घो`
 - Remove private drafts and unintended metadata.
 - Confirm that fictional scenes are clearly identified.
 - Review the editorial policy and publication licences.
